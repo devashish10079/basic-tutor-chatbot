@@ -2,6 +2,10 @@
 
 Ask a question about Python fundamentals and inspect the lesson passages behind the answer. The sample lessons cover variables, collections, loops, conditionals, and functions.
 
+## Web interface
+
+![Basic Tutor Chatbot answering a Python for-loop question with its lesson source expanded](docs/chat-preview.png)
+
 ## Run locally
 
 Requires Python 3.10 or newer. The default mode runs offline with Python's standard library.
